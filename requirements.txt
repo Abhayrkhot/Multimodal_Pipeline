@@ -1,0 +1,12 @@
+torch>=2.0.0
+transformers>=4.35.0
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+pillow
+numpy
+peft
+bitsandbytes
+
+
